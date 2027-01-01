@@ -1,0 +1,30 @@
+PROJECT: Government Schemes Intelligence and Insights Platform
+
+Team Members and Responsibilities
+
+1. Joshita – Researching
+   - Research government schemes and user requirements.
+   - Collect and analyze information related to the project.
+
+2. Muzaina Aafrin Khanum – Documentation and Written Work
+   - Prepare project documentation and reports.
+   - Handle all written work and project records.
+
+3. Muhsina - Wireframing
+   - Design the wireframes and layout for the web application.
+   - Create the basic structure and user flow before development
+
+4. Ajay – Frontend Development
+   - Design and develop the user interface (UI).
+   - Implement web pages based on the wireframes.
+
+5. Sanjana – Backend Development
+   - Develop server-side logic and APIs.
+   - Manage database integration and functionality.
+
+6. Thrisha –Testing and Debugging
+   - Test the application for errors and bugs.
+   - Perform debugging and ensure smooth functionality.
+
+Project Workflow:
+Researching → Documentation & Wireframing → Frontend Development → Backend Development → Testing & Debugging-> deployment.
